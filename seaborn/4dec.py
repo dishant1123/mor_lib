@@ -27,9 +27,9 @@ Common functions:
 - sns.lineplot()  ----> done 
 - sns.barplot()  -----> done 
 - sns.countplot() -----> done 
-- sns.boxplot()
+- sns.boxplot()   ------> done  
 - sns.histplot()
-- sns.heatmap()
+- sns.heatmap()  ------> done 
 
 """
 
