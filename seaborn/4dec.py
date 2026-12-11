@@ -12,9 +12,9 @@ Figure-Level Functions:
 Definition: Figure-level functions create and manage the entire figure. They provide additional features such as automatic subplot creation, multiple charts, and grouping data into different categories.
 
 Common functions:
-- sns.relplot()
-- sns.catplot()
-- sns.displot()
+- sns.relplot() ----> done 
+- sns.catplot() ----> done 
+- sns.displot() -----> done
 - sns.jointplot()
 - sns.pairplot()
     
@@ -28,7 +28,7 @@ Common functions:
 - sns.barplot()  -----> done 
 - sns.countplot() -----> done 
 - sns.boxplot()   ------> done  
-- sns.histplot()
+- sns.histplot() -----> done 
 - sns.heatmap()  ------> done 
 
 """

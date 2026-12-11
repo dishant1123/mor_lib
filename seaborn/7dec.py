@@ -66,14 +66,13 @@ sales vs  profit  -------> 0.70 -----> positive  coorelation
 df=pd.read_csv("matplotlib/sample_superstore.csv")  # df.corr 
 
 result = df.corr(numeric_only=True) 
-
 sns.heatmap(result, 
             annot=True, 
             cmap='coolwarm')    
 plt.title("heatmap")
 plt.show()
 """
-coorealtion  value  :  1 -----> positive  coorelation
+coorelation  value  :  1 -----> positive  coorelation
                        >.80  -----> positive  
                        >0.5  - 0.80  ----> moderate  positive  corr 
                        > 0.5   ----> neagative  
