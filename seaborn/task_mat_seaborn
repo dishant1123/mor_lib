@@ -1,0 +1,36 @@
+using sample_super_store :  
+Task 1  
+
+Monthly Sales Trend Analysis: Calculate monthly sales and 
+create a line plot to visualize sales trends. Highlight the 
+month with the highest sales using annotations.
+
+Task 2: Category-wise Sales Comparison: Calculate total sales for each product category and create a 
+customized bar chart with sales values displayed on top of each bar.
+
+Task 3 : Sales Distribution Analysis: Create a histogram of the Sales column with 20 bins. 
+Display mean and median using vertical reference lines and analyze the distribution.
+
+Task 4 : Regional Sales Dashboard: Create a 2×2 subplot dashboard showing regional sales, 
+regional profit, monthly sales trends, and sales vs profit using Matplotlib.
+
+Task 5  : Quantity vs Sales Analysis: Create a scatter plot between Quantity and Sales. 
+Use different colors for product categories and identify the relationship between both variables.
+
+Task 6 : Sales and Profit Distribution: Create histogram and KDE plots using Seaborn to visualize the 
+distribution of Sales and Profit. 
+Compare both distributions.
+
+Task 7 : Category-wise Profit Analysis: Create boxplots and violinplots to compare 
+profit distributions across Furniture, Office Supplies, and Technology categories. 
+Identify potential outliers.
+
+Task 8 : Customer Segment Analysis: Create countplots to compare orders across 
+Consumer, Corporate, and Home Office segments. Also visualize order counts across product categories.
+
+Task 9 : Correlation Analysis: Calculate the correlation matrix for Sales, Profit, Quantity, and Discount. 
+Create a Seaborn heatmap with correlation values displayed inside each cell.
+
+Task 10 : 10. Sales vs Profit Relationship: Create a Seaborn scatterplot 
+using Sales and Profit, differentiate regions using the hue parameter, create a 
+regression plot, and analyze the relationship.
